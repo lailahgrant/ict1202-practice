@@ -35,4 +35,6 @@ int main()
         printf("Invalid Input!!!\nMarks have to be between 0 and 100");
     }
 
+    return 0;
+
 }
